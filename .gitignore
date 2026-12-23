@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+
+# Environment files and secrets
+.env*
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*.json
+
+# Logs, caches and editor/OS files
+*.log
+.vercel/
+.cache/
+.vite/
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
