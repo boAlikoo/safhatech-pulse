@@ -36,11 +36,15 @@ function SectionLabel({ number, children }) {
   return <p className="section-label"><span>{pad(number)}</span>{children}</p>;
 }
 
+// Plan card styles this design supports (`variant` in src/data/offers.js → CSS class).
+// The Customization Studio reads these names to offer the same choices in its editor.
+const OFFER_VARIANTS = { ivory: 'plan-ivory', lime: 'plan-lime', dark: 'plan-dark' };
+
 // A membership plan, using the master's offer fields.
 function PlanCard({ offer, index, onChoose }) {
   const price = offer.price ?? offer.originalPrice;
   return (
-    <article className={'plan-card plan-' + (offer.variant || 'ivory') + ' reveal'} style={{ '--d': index }}>
+    <article className={'plan-card ' + (OFFER_VARIANTS[offer.variant] ?? OFFER_VARIANTS.ivory) + ' reveal'} style={{ '--d': index }}>
       <div className="plan-photo"><Photo image={offer} /></div>
       <div className="plan-body">
         <h3>{offer.title}</h3>

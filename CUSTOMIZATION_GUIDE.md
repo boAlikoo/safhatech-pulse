@@ -44,7 +44,7 @@ sections: { facilities: true, schedule: true, offers: true, gallery: true, appro
 ```
 
 - **Logo:** a blank `logo` shows the name as a wordmark with a small heartbeat mark.
-- **Starting price:** `membership.monthlyPrice` appears in the hero facts and above the plans. Keep it equal to the cheapest plan; a test checks this. Set `membership: null` to hide both.
+- **Starting price:** `membership.monthlyPrice` appears in the hero facts and above the plans. Keep it equal to the cheapest plan; a test checks this. Set `monthlyPrice: null` (keep the `membership` object) to hide both.
 - **Section flags:** set a flag to `false` to hide that section and its menu link.
 - **`gallery` flag:** hides both the coaches and the club photos.
 - **`schedule: false`:** hides the class schedule, the "classes a week" hero fact, the next-class line in the hero card and the "Class schedule" buttons. The live open/closed status and the contact card's opening hours remain.
@@ -115,7 +115,7 @@ In `src/data/offers.js`:
   label: 'per month · gym and all classes',   // the billing line under the price
   price: 65, currency: 'USD',
   active: true,
-  variant: 'lime',                            // 'ivory', 'lime' or 'dark'
+  variant: 'lime',                            // 'ivory', 'lime' or 'dark' (see OFFER_VARIANTS in src/App.jsx)
   file: 'plan-unlimited.webp', alt: 'Describe the photo',
   inquiry: 'Hello PULSE, I’d like to join on the Unlimited plan.',
 },
